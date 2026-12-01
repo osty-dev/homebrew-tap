@@ -1,28 +1,28 @@
 class Osty < Formula
   desc "Pre-install supply-chain firewall, provenance and policy CLI for software fleets"
   homepage "https://osty.dev"
-  version "0.1.0"
+  version "0.1.1"
   license all_of: ["Apache-2.0", "LicenseRef-Osty-Source-Available"]
 
   on_macos do
     on_arm do
-      url "https://github.com/osty-dev/osty/releases/download/v0.1.0/osty_0.1.0_darwin_arm64.tar.gz"
-      sha256 "a12cb2882fba1e496f3ced0073273cf0f4a87755a4c03f360c029c074922d06c"
+      url "https://github.com/osty-dev/osty/releases/download/v0.1.1/osty_0.1.1_darwin_arm64.tar.gz"
+      sha256 "2f96b8f6e350c1adf346c4029040799d9293965ab9b5521b48e9b75b6894b1c0"
     end
     on_intel do
-      url "https://github.com/osty-dev/osty/releases/download/v0.1.0/osty_0.1.0_darwin_amd64.tar.gz"
-      sha256 "179054e0645f104e0258ae7e5b7b58a6692cd1c3a826a965dbab81c95eec0803"
+      url "https://github.com/osty-dev/osty/releases/download/v0.1.1/osty_0.1.1_darwin_amd64.tar.gz"
+      sha256 "edfb01d727f928732c7fe8eebad2c8d9db0ec5a57629de5e620d3f8054a52e0b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/osty-dev/osty/releases/download/v0.1.0/osty_0.1.0_linux_arm64.tar.gz"
-      sha256 "5d536abbd48567ec8b4910aae41fc1639aa2a7aa4abfeef6f3486147425c0b1d"
+      url "https://github.com/osty-dev/osty/releases/download/v0.1.1/osty_0.1.1_linux_arm64.tar.gz"
+      sha256 "acf1011aa92eb8127b426f4234e45d1c031df00f247b2ec5ce30fb6cb6bec14b"
     end
     on_intel do
-      url "https://github.com/osty-dev/osty/releases/download/v0.1.0/osty_0.1.0_linux_amd64.tar.gz"
-      sha256 "49a8e656e199db3576331bcf8cbc2364bc8be9837babbceb9d611d6204a406dd"
+      url "https://github.com/osty-dev/osty/releases/download/v0.1.1/osty_0.1.1_linux_amd64.tar.gz"
+      sha256 "d502e19e204e4e0c336ead050649ff1f2a61660bb82dc9927347e81ff2e7befb"
     end
   end
 
